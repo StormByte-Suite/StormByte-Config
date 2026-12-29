@@ -22,7 +22,7 @@ If you landed here from a release link and have not read the tree:
 
 [Unreleased]: https://github.com/StormByte-Suite/StormByte-Config/compare/3.0.1...HEAD
 
-## [3.0.1] - 2026-12-27
+## [3.0.1] - 2026-12-29
 
 ### Changed
 
